@@ -1,4 +1,4 @@
-import { BarChart2, ExternalLink, Layout, Lightbulb, MessageCircle, MessageSquare, TrendingUp } from "lucide-react";
+import { BarChart2, Clock, ExternalLink, Layout, Lightbulb, MessageCircle, MessageSquare, TrendingUp } from "lucide-react";
 import { useMemo } from "react";
 import { useBrowserConfig } from "src/hooks/env/BrowserEnv";
 
@@ -35,6 +35,11 @@ export const useSidebarItems = () => {
         labelID: "insights",
         pathname: "/insights",
         icon: Lightbulb,
+      },
+      {
+        labelID: "usage",
+        pathname: "/usage",
+        icon: Clock,
       },
       {
         labelID: "stats",
